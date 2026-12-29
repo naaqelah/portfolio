@@ -1,5 +1,6 @@
 /**
  * Every word, number, link and image path on the site lives in this file.
+ * Write image paths as 'images/name.jpg', without a slash in front: with one they break on GitHub Pages.
  * The testimonials are FICTIONAL placeholders: replace before launch.
  */
 
@@ -15,8 +16,8 @@ export const profile = {
   whatsapp: '+62 815 1706 2432', // the footer link; leave it empty to hide the link
   location: 'Jakarta, Indonesia', // placeholder
   timeZone: 'Asia/Jakarta',
-  portrait: '/images/me.png', // transparent cutout; the hero shows it in black and white
-  avatar: '/images/web.jpeg',
+  portrait: 'images/me.png', // transparent cutout; the hero shows it in black and white
+  avatar: 'images/web.jpeg',
 }
 
 export const nav = {
@@ -58,7 +59,7 @@ export const work = {
       summary: 'Helping people discover career opportunities that match their skills and interests.',
       tags: ['Careers', 'Mobile app'],
       metric: { value: 'Career Platform', label: 'Explore your future' },
-      image: '/images/project-carevo.webp',
+      image: 'images/project-carevo.webp',
       alt: 'Phone resting on a laptop, showing the Carevo welcome screen with the headline Start Your Career',
       problem: 'Many people struggle to find job opportunities that match their skills and interests. They also have difficulty discovering suitable career paths and showcasing their abilities to potential employers.',
       approach: 'I designed Carevo to simplify the career discovery process, making it easier for users to explore opportunities and find suitable jobs.',
@@ -77,7 +78,7 @@ export const work = {
       summary: 'An UMKM empowerment platform designed to help small business owners manage their businesses, calculate production costs, and grow with confidence.',
       tags: ['UMKM', 'Mobile app'],
       metric: { value: 'UMKM Platform', label: 'Grow with confidence' },
-      image: '/images/dayakarya.png',
+      image: 'images/dayakarya.png',
       focus: 'center 28%',
       alt: 'Hand holding a phone with the Dayakarya welcome screen, seen from above',
       problem: 'Many small business owners struggle to calculate their Cost of Goods Sold (HPP) accurately and manage their business finances. As a result, setting the right selling price and monitoring business performance becomes challenging.',
@@ -104,7 +105,7 @@ export const work = {
       summary: 'A mobile productivity app designed to help users organize daily tasks, manage projects, and stay on top of their schedules.',
       tags: ['Productivity', 'Mobile app'],
       metric: { value: 'All-in-One', label: 'Productivity Workspace' },
-      image: '/images/project-remindoo.webp',
+      image: 'images/project-remindoo.webp',
       focus: 'center 26%', // optional: which part of the picture stays visible when it is cropped
       alt: 'Five phones on a blue background showing Remindoo sign-up, home, tasks, calendar and settings screens',
       problem: 'Managing multiple tasks, personal projects, and daily schedules can become overwhelming. Users often struggle to keep track of deadlines, organize priorities, and monitor their progress across different activities.',
@@ -126,8 +127,8 @@ export const work = {
       summary: 'A floral shopping experience designed to make every moment more beautiful.',
       tags: ['E-commerce'],
       metric: { value: '100%', label: 'Floral-inspired shopping experience' },
-      image: '/images/project-blossom.webp',
-      cardImage: '/images/project-blossom-card.webp', // optional: a tighter crop for the card
+      image: 'images/project-blossom.webp',
+      cardImage: 'images/project-blossom-card.webp', // optional: a tighter crop for the card
       focus: 'center 15%',
       alt: 'Laptop held up by white cords, showing the Blossom by Nana home page with a pink lily',
       problem: 'Finding the perfect bouquet for meaningful moments can be overwhelming, especially when customers struggle to discover beautiful arrangements that match their preferences and occasions.',
@@ -144,7 +145,7 @@ export const work = {
       summary: 'A modern banking website designed to make financial services simple, secure, and accessible.',
       tags: ['Finance', 'Banking', 'Web Design', 'UI/UX Design'],
       metric: { value: 'Simple. Transparent. Secure.' },
-      image: '/images/project-nabank.webp',
+      image: 'images/project-nabank.webp',
       focus: 'center 22%',
       alt: 'Laptop on a dark metal surface showing the NaBank home page with the headline Banking Solution',
       problem: 'Traditional banking experiences can often feel complicated and overwhelming, making it difficult for users to navigate financial services and access essential banking information.',
@@ -160,7 +161,7 @@ export const work = {
       summary: 'A furniture and home living store that brings comfort, warmth, and function to every corner of the home.',
       tags: ['Furniture'],
       metric: { value: '8', label: 'Shopping categories' },
-      image: '/images/project-nestora.webp',
+      image: 'images/project-nestora.webp',
       focus: '10% 50%',
       alt: 'Nestora furniture store shown on a laptop and a phone, with the headline Inspired by Nature, Made for You',
       problem: 'Choosing furniture online is difficult. Shoppers need to picture each piece in their own home, and they want clear answers about delivery, payment, and returns before they order.',
@@ -188,7 +189,7 @@ export const caseStudy = { problem: 'The problem', approach: 'What I did', resul
 export const experience = {
   title: ["Where I've competed,", 'and how it went.'],
   labels: { result: 'Result', competition: 'Competition', date: 'Date', category: 'Category', organizer: 'Organizer' },
-  // newest first; `initials` shows in a black tile, or add logo: '/logos/file.svg' to use a real logo
+  // newest first; `initials` shows in a black tile, or add logo: 'logos/file.svg' to use a real logo
   entries: [
     {
       name: 'UX Day', initials: 'UX', result: 'Finalist',
@@ -225,11 +226,11 @@ export const experience = {
 export const certificates = {
   title: ["What I've studied,", 'with certificates.'],
   items: [
-    { name: 'Applied Data Science with Microsoft Fabric', issuer: 'Dicoding', date: '23 February 2026', image: '/images/certificate-1.webp', width: 1131, height: 800 },
-    { name: 'Brand Identity Design', issuer: 'MySkill', date: '21 February 2026', image: '/images/certificate-2.webp', width: 1422, height: 800 },
-    { name: 'Web Development Series 13.0', issuer: 'dibimbing', date: '23–24 February 2026', image: '/images/certificate-3.webp', width: 1121, height: 800 },
-    { name: 'UI/UX Free Class', issuer: 'dibimbing', date: '5–6 March 2026', image: '/images/certificate-4.webp', width: 1121, height: 800 },
-    { name: 'Web Programming Basics', issuer: 'Dicoding', date: '25 February 2026', image: '/images/certificate-5.webp', width: 1131, height: 800 },
+    { name: 'Applied Data Science with Microsoft Fabric', issuer: 'Dicoding', date: '23 February 2026', image: 'images/certificate-1.webp', width: 1131, height: 800 },
+    { name: 'Brand Identity Design', issuer: 'MySkill', date: '21 February 2026', image: 'images/certificate-2.webp', width: 1422, height: 800 },
+    { name: 'Web Development Series 13.0', issuer: 'dibimbing', date: '23–24 February 2026', image: 'images/certificate-3.webp', width: 1121, height: 800 },
+    { name: 'UI/UX Free Class', issuer: 'dibimbing', date: '5–6 March 2026', image: 'images/certificate-4.webp', width: 1121, height: 800 },
+    { name: 'Web Programming Basics', issuer: 'Dicoding', date: '25 February 2026', image: 'images/certificate-5.webp', width: 1131, height: 800 },
   ],
 }
 
@@ -262,14 +263,14 @@ export const toolkit = {
 export const testimonials = {
   title: ['Trusted by teams', 'in {count} cities.'],
   intro: 'Notes from people I shipped with, pinned where they work.',
-  map: '/images/world-dots.webp',
+  map: 'images/world-dots.webp',
   people: [
-    { name: 'Marisol Vega', role: 'Product Manager, Warung Go', city: 'San Francisco', photo: '/images/person-1.webp', tilt: -5, pin: [12.7, 30], rest: [8, 70], quote: 'Akhna turns a messy brief into one clear screen faster than anyone I know.' },
-    { name: 'Theo Lindqvist', role: 'Head of Design, Rawi', city: 'Toronto', photo: '/images/person-2.webp', tilt: 4, pin: [24.7, 25.6], rest: [21, 80], quote: 'The Figma file reads like a spec, and the React reads like the Figma file.' },
-    { name: 'Imogen Hartley', role: 'UX Researcher, Klinika', city: 'London', photo: '/images/person-3.webp', tilt: -4, pin: [46.9, 19.8], rest: [40, 62], quote: 'Akhna joins every user call, and it shows in each flow we release.' },
-    { name: 'Omar Bello', role: 'Engineering Manager, Rawi', city: 'Dubai', photo: '/images/person-4.webp', tilt: 5, pin: [62.4, 39.4], rest: [64, 80], quote: 'I got a pull request instead of a ticket. We shipped two sprints early.' },
-    { name: 'Raka Wijaya', role: 'Head of Product, Sagara', city: 'Jakarta', photo: '/images/person-5.webp', tilt: -5, pin: [76.8, 62.9], rest: [77, 94], quote: 'Sign-up was our worst number. Three months later it was our best one.' },
-    { name: 'Noa Tanabe', role: 'Studio Lead, Lintas', city: 'Tokyo', photo: '/images/person-6.webp', tilt: 4, pin: [85.9, 31.6], rest: [93, 68], quote: 'Even as an intern, Akhna asked better questions than most of our seniors.' },
+    { name: 'Marisol Vega', role: 'Product Manager, Warung Go', city: 'San Francisco', photo: 'images/person-1.webp', tilt: -5, pin: [12.7, 30], rest: [8, 70], quote: 'Akhna turns a messy brief into one clear screen faster than anyone I know.' },
+    { name: 'Theo Lindqvist', role: 'Head of Design, Rawi', city: 'Toronto', photo: 'images/person-2.webp', tilt: 4, pin: [24.7, 25.6], rest: [21, 80], quote: 'The Figma file reads like a spec, and the React reads like the Figma file.' },
+    { name: 'Imogen Hartley', role: 'UX Researcher, Klinika', city: 'London', photo: 'images/person-3.webp', tilt: -4, pin: [46.9, 19.8], rest: [40, 62], quote: 'Akhna joins every user call, and it shows in each flow we release.' },
+    { name: 'Omar Bello', role: 'Engineering Manager, Rawi', city: 'Dubai', photo: 'images/person-4.webp', tilt: 5, pin: [62.4, 39.4], rest: [64, 80], quote: 'I got a pull request instead of a ticket. We shipped two sprints early.' },
+    { name: 'Raka Wijaya', role: 'Head of Product, Sagara', city: 'Jakarta', photo: 'images/person-5.webp', tilt: -5, pin: [76.8, 62.9], rest: [77, 94], quote: 'Sign-up was our worst number. Three months later it was our best one.' },
+    { name: 'Noa Tanabe', role: 'Studio Lead, Lintas', city: 'Tokyo', photo: 'images/person-6.webp', tilt: 4, pin: [85.9, 31.6], rest: [93, 68], quote: 'Even as an intern, Akhna asked better questions than most of our seniors.' },
   ],
 }
 

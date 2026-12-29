@@ -3,7 +3,7 @@ import { toolkit } from '../data'
 import { ScrollTrigger, clamp, gsap, useGSAP } from '../lib/motion'
 
 const { tools } = toolkit
-const icon = (t) => `/tools/${t.icon}.svg`
+const icon = (t) => `tools/${t.icon}.svg`
 
 /** Uneven starting spots, as fractions of the stage from its centre: half left, half right. */
 const scatter = [
